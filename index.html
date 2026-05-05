@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Fluency Rubric</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-content">
+        <div class="header-label">Framework</div>
+        <h1>AI Fluency Rubric</h1>
+        <p class="header-sub">Four levels of capability — with discernment and accountability running through every level.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Level overview cards -->
+  <section class="levels-overview">
+    <div class="container">
+      <div class="levels-grid">
+
+        <div class="level-card level-0">
+          <div class="level-badge">L0</div>
+          <h2>Not Using AI</h2>
+          <p>Does not use AI in their work. Throughput bounded entirely by manual effort.</p>
+          <div class="level-tag">No trajectory</div>
+        </div>
+
+        <div class="level-card level-1">
+          <div class="level-badge">L1</div>
+          <h2>Casual User</h2>
+          <p>Uses AI ad hoc through chat. Output quality varies session to session. Easily distracted by new tools.</p>
+          <div class="level-tag">Often stuck</div>
+        </div>
+
+        <div class="level-card level-2">
+          <div class="level-badge">L2</div>
+          <h2>Operator</h2>
+          <p>Has built repeatable AI systems into core work. Ships small automations that hold up over time.</p>
+          <div class="level-tag">Visible iteration</div>
+        </div>
+
+        <div class="level-card level-3">
+          <div class="level-badge">L3</div>
+          <h2>Architect</h2>
+          <p>Redesigns how work itself happens. Thinks in systems, policy, and what humans should never delegate.</p>
+          <div class="level-tag">Pulls others up</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Main rubric table -->
+  <section class="rubric-section">
+    <div class="container">
+      <h2 class="section-title">Full Rubric</h2>
+      <p class="section-sub">Read the weakest dimension, not the average.</p>
+
+      <!-- Mobile: dimension cards -->
+      <div class="dimension-cards">
+
+        <div class="dimension-block">
+          <div class="dim-header">
+            <span class="dim-icon">💬</span>
+            <h3>How they work with AI</h3>
+          </div>
+          <div class="dim-levels">
+            <div class="dim-cell level-0-bg">
+              <span class="dim-level-label l0">L0</span>
+              <p>Throughput bounded by manual effort.</p>
+            </div>
+            <div class="dim-cell level-1-bg">
+              <span class="dim-level-label l1">L1</span>
+              <p>Opens a chat, types a prompt, copies the answer out. No reusable artifacts. Starts over each session.</p>
+            </div>
+            <div class="dim-cell level-2-bg">
+              <span class="dim-level-label l2">L2</span>
+              <p>Uses Projects, skills, custom instructions, and shared context. Same input produces predictable output regardless of who runs it.</p>
+            </div>
+            <div class="dim-cell level-3-bg">
+              <span class="dim-level-label l3">L3</span>
+              <p>Designs the operating model: which work agents do, which work humans do, where the handoffs are, what the review layer looks like.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="dimension-block">
+          <div class="dim-header">
+            <span class="dim-icon">🎯</span>
+            <h3>Discernment</h3>
+          </div>
+          <div class="dim-levels">
+            <div class="dim-cell level-0-bg">
+              <span class="dim-level-label l0">L0</span>
+              <p>Not applicable.</p>
+            </div>
+            <div class="dim-cell level-1-bg">
+              <span class="dim-level-label l1">L1</span>
+              <p>Tries every new tool that trends. Cannot articulate why one tool beats another. Often unaware of tools the company already pays for.</p>
+            </div>
+            <div class="dim-cell level-2-bg">
+              <span class="dim-level-label l2">L2</span>
+              <p>Picks tools based on fit, not novelty. Knows the company stack and uses it. Will reject a shiny tool if the existing one solves the problem.</p>
+            </div>
+            <div class="dim-cell level-3-bg">
+              <span class="dim-level-label l3">L3</span>
+              <p>Decides what should not be automated. Sets policy on tool sprawl. Knows when a workflow is too high-stakes for current AI capability.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="dimension-block">
+          <div class="dim-header">
+            <span class="dim-icon">✅</span>
+            <h3>Accountability</h3>
+          </div>
+          <div class="dim-levels">
+            <div class="dim-cell level-0-bg">
+              <span class="dim-level-label l0">L0</span>
+              <p>Owns their manual output.</p>
+            </div>
+            <div class="dim-cell level-1-bg">
+              <span class="dim-level-label l1">L1</span>
+              <p>Often ships AI output without checking it carefully. Cannot always tell when the AI is wrong. Treats hallucinations as the AI's fault.</p>
+            </div>
+            <div class="dim-cell level-2-bg">
+              <span class="dim-level-label l2">L2</span>
+              <p>Defines what good looks like before starting. Reviews AI output critically. Owns the outcome of their automations, including the failures.</p>
+            </div>
+            <div class="dim-cell level-3-bg">
+              <span class="dim-level-label l3">L3</span>
+              <p>Owns the accountability model itself. Designs how the org catches AI mistakes, who gets paged, what gets rolled back, where the audit trail lives.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="dimension-block">
+          <div class="dim-header">
+            <span class="dim-icon">🔭</span>
+            <h3>Scope of Impact</h3>
+          </div>
+          <div class="dim-levels">
+            <div class="dim-cell level-0-bg">
+              <span class="dim-level-label l0">L0</span>
+              <p>Their own tasks.</p>
+            </div>
+            <div class="dim-cell level-1-bg">
+              <span class="dim-level-label l1">L1</span>
+              <p>Their own tasks, sometimes faster.</p>
+            </div>
+            <div class="dim-cell level-2-bg">
+              <span class="dim-level-label l2">L2</span>
+              <p>Their team's processes. Their automations are used by others.</p>
+            </div>
+            <div class="dim-cell level-3-bg">
+              <span class="dim-level-label l3">L3</span>
+              <p>Cross-functional. Can revamp how a department or function operates.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="dimension-block">
+          <div class="dim-header">
+            <span class="dim-icon">📈</span>
+            <h3>Slope Signal</h3>
+            <span class="dim-hint">Are they still climbing?</span>
+          </div>
+          <div class="dim-levels">
+            <div class="dim-cell level-0-bg">
+              <span class="dim-level-label l0">L0</span>
+              <p>No trajectory.</p>
+            </div>
+            <div class="dim-cell level-1-bg">
+              <span class="dim-level-label l1">L1</span>
+              <p>Often stuck. Same three tools, same prompts, no compounding.</p>
+            </div>
+            <div class="dim-cell level-2-bg">
+              <span class="dim-level-label l2">L2</span>
+              <p>Visible iteration. Abandons what does not work. Builds on what does.</p>
+            </div>
+            <div class="dim-cell level-3-bg">
+              <span class="dim-level-label l3">L3</span>
+              <p>Pulls others up the curve. Their slope shows up in the org's slope.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="dimension-block">
+          <div class="dim-header">
+            <span class="dim-icon">🚧</span>
+            <h3>What They Cannot Yet Do</h3>
+          </div>
+          <div class="dim-levels">
+            <div class="dim-cell level-0-bg">
+              <span class="dim-level-label l0">L0</span>
+              <p>Anything with AI.</p>
+            </div>
+            <div class="dim-cell level-1-bg">
+              <span class="dim-level-label l1">L1</span>
+              <p>Cannot reliably reproduce their own results. Cannot explain why an output came out the way it did.</p>
+            </div>
+            <div class="dim-cell level-2-bg">
+              <span class="dim-level-label l2">L2</span>
+              <p>Cannot redesign a process they did not already understand manually. Cannot yet design the review and failure-handling layer.</p>
+            </div>
+            <div class="dim-cell level-3-bg">
+              <span class="dim-level-label l3">L3</span>
+              <p>Cannot be evaluated by output volume alone. Their best work shows up in what did not have to be built.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="dimension-block">
+          <div class="dim-header">
+            <span class="dim-icon">🗣️</span>
+            <h3>Interview / 1:1 Tell</h3>
+          </div>
+          <div class="dim-levels">
+            <div class="dim-cell level-0-bg">
+              <span class="dim-level-label l0">L0</span>
+              <p>"I haven't really used it."</p>
+            </div>
+            <div class="dim-cell level-1-bg">
+              <span class="dim-level-label l1">L1</span>
+              <p>"I tried [latest hyped tool] last week, it was cool." Cannot show a workflow they reuse.</p>
+            </div>
+            <div class="dim-cell level-2-bg">
+              <span class="dim-level-label l2">L2</span>
+              <p>Can walk you through a system they built, why they built it that way, and what they would change.</p>
+            </div>
+            <div class="dim-cell level-3-bg">
+              <span class="dim-level-label l3">L3</span>
+              <p>Talks about tradeoffs, second-order effects, and what they decided not to automate and why.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Design notes -->
+  <section class="design-notes-section">
+    <div class="container">
+      <h2 class="section-title">Design Notes</h2>
+      <p class="section-sub">The reasoning behind the rubric's structure.</p>
+
+      <div class="notes-grid">
+
+        <div class="note-card">
+          <div class="note-number">01</div>
+          <h3>Why four levels</h3>
+          <p>Four is enough to capture the meaningful jumps without turning the rubric into a checklist nobody uses. More levels invite false precision and arguments about whether someone is a 2.5 or a 3. Fewer would collapse the difference between operator and architect — which is the most important distinction here.</p>
+        </div>
+
+        <div class="note-card">
+          <div class="note-number">02</div>
+          <h3>Why discernment and accountability are dimensions, not levels</h3>
+          <p>Both show up at every level, just differently. An L1 shows poor discernment by tool-hopping. An L3 shows it by deciding what not to automate. Treating them as their own axes prevents someone from being rated L3 on capability while being L1 on judgment.</p>
+        </div>
+
+        <div class="note-card">
+          <div class="note-number">03</div>
+          <h3>Read the weakest dimension, not the average</h3>
+          <p>Capability without accountability is a liability. Someone who builds well but ships wrong answers is operating at the level of their weakest dimension, not their strongest. When placing someone on this rubric, look at where they're weakest, not where they're strongest.</p>
+        </div>
+
+        <div class="note-card">
+          <div class="note-number">04</div>
+          <h3>Slope matters more than snapshot</h3>
+          <p>Where someone is today is a snapshot. How they got there predicts where they'll be in six months. Look for what they tried, abandoned, and kept. A plateaued L2 is in worse shape than a fast-moving L1.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>AI Fluency Rubric — A framework for evaluating capability with discernment and accountability.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
