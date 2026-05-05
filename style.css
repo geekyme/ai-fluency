@@ -98,6 +98,8 @@ body {
   position: relative;
   overflow: hidden;
   transition: transform 0.15s ease, box-shadow 0.15s ease;
+  display: flex;
+  flex-direction: column;
 }
 
 .level-card:hover {
@@ -143,6 +145,7 @@ body {
   color: var(--text-secondary);
   line-height: 1.55;
   margin-bottom: 16px;
+  flex: 1;
 }
 
 .level-tag {
@@ -307,6 +310,21 @@ body {
 .site-footer p {
   font-size: 0.82rem;
   color: var(--text-muted);
+}
+
+.footer-author {
+  margin-top: 6px;
+}
+
+.footer-author a {
+  color: var(--text-muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.15s ease;
+}
+
+.footer-author a:hover {
+  color: var(--text-secondary);
 }
 
 /* ===== Responsive ===== */
